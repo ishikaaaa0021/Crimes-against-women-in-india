@@ -1,0 +1,13 @@
+# Core dependencies
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization libraries
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.17.0
+
+# Optional: For better performance
+openpyxl>=3.1.0  # For Excel file support
+xlrd>=2.0.0      # For reading Excel files
